@@ -8,8 +8,8 @@ invalidation level — to /output/entry.txt.
 import os
 
 LINE = (
-    "Call: ETH closes tomorrow near $1,285 (from $1,323 now). "
-    "Thesis: BTC already slipped from ~$44,493 to $43,414 today, and ETH "
+    "Call: ETH closes tomorrow near $1,285 (from $1,336 now). "
+    "Thesis: BTC already slipped from ~$44,493 to $43,645 today, and ETH "
     "follows BTC-led risk-off with a lag \u2014 the higher-beta leg. Spot selling "
     "hits ETH/BTC as leveraged longs unwind, so each bounce meets fresh "
     "supply, not dip-buying, and with no ETH catalyst due tomorrow the path "
